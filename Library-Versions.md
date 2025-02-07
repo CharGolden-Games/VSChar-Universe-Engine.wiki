@@ -1,4 +1,4 @@
-Having issues compiling? use these!
+# Having issues compiling? use these!
 
 discord_rpc: use `haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc.git`
 
